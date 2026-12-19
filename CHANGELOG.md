@@ -8,6 +8,15 @@ and this project follows
 
 ## [Unreleased]
 
+## [3.0.1] - 2026-12-19
+
+### Security
+
+- Pin Go 1.27.5 for builds and security scans, and update `golang.org/x/net` to
+  v0.64.0 and `golang.org/x/crypto` to v0.60.0.
+- Update Wrangler, Miniflare, and transitive npm dependencies to address
+  findings in `cross-spawn`, `glob`, `minimatch`, `semver`, and `ws`.
+
 ## [3.0.0] - 2026-11-11
 
 ### Added
