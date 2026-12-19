@@ -2,7 +2,7 @@ module github.com/wojciechpolak/dud/tools
 
 go 1.26.6
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 tool (
 	github.com/fzipp/gocyclo/cmd/gocyclo

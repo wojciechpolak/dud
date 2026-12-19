@@ -2,7 +2,7 @@ module github.com/wojciechpolak/dud/client
 
 go 1.26.6
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	charm.land/bubbles/v2 v2.2.1
@@ -15,10 +15,10 @@ require (
 	github.com/charmbracelet/x/windows v0.2.2
 	github.com/fxamacker/cbor/v2 v2.9.2
 	github.com/hajimehoshi/ebiten/v2 v2.9.7
-	golang.org/x/crypto v0.58.0
-	golang.org/x/net v0.62.0
-	golang.org/x/sys v0.49.0
-	golang.org/x/text v0.43.0
+	golang.org/x/crypto v0.60.0
+	golang.org/x/net v0.64.0
+	golang.org/x/sys v0.50.0
+	golang.org/x/text v0.44.0
 )
 
 require (
@@ -41,5 +41,5 @@ require (
 	github.com/sahilm/fuzzy v0.1.3 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	github.com/xo/terminfo v1.0.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
 )

@@ -14,7 +14,7 @@ graphics and pixel-size probes.
 
 The capability matrix is `scripts/release-targets.json`. The desktop package is
 `dud-darwin-arm64-desktop.tar.gz`, built on a native macOS arm64 host with Go
-1.27.4, Xcode 26.5 build 17F42, SDK 26.5 and Apple clang 21.0.0 build
+1.27.5, Xcode 26.5 build 17F42, SDK 26.5 and Apple clang 21.0.0 build
 clang-2100.1.1.101. The CLI is compiled with cgo disabled. Its separate renderer
 uses cgo and system Apple frameworks. Its recorded link inputs include Cocoa,
 IOKit, CoreVideo, CoreFoundation, Security, AppKit, CoreGraphics, CoreServices

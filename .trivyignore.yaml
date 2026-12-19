@@ -1,0 +1,7 @@
+misconfigurations:
+  - id: DS-0026
+    paths:
+      - client/Dockerfile
+    statement:
+      The client container runs one command and reports its result through the
+      process exit status.

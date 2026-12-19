@@ -106,6 +106,7 @@ jobs:
           output: ${{ runner.temp }}/trivy.json
           cache-dir: ${{ runner.temp }}/trivy-cache
           scanners: vuln,secret,misconfig
+          trivyignores: .trivyignore.yaml
           exit-code: '0'
 
       - name: Enforce scanner waiver expiry
